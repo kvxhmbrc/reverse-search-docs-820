@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kvxhmbrc.github.io/reverse-search-docs-820/sitemap.xml
